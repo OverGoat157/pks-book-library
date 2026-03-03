@@ -1,0 +1,6 @@
+.claude/
+tmp_build/
+bin/
+obj/
+*.user
+.vs/
